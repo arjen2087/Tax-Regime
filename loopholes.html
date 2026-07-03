@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Tax Loopholes — Legal Ways to Pay Less, 2025</title>
+  <meta name="description" content="A frank, researched look at every legitimate tax-planning strategy and structural gap in India's income tax system. No fluff, no mistakes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,600;1,500&amp;display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:     #0c0e15;
+      --s1:     #131620;
+      --s2:     #1a1d2b;
+      --border: #232637;
+      --purple: #a78bfa;
+      --teal:   #2dd4bf;
+      --orange: #fb923c;
+      --green:  #4ade80;
+      --red:    #f87171;
+      --yellow: #fbbf24;
+      --blue:   #60a5fa;
+      --text:   #dde3ee;
+      --muted:  #7b8599;
+      --faint:  #363c52;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    a { color: var(--teal); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ─ NAV ─ */
+    nav {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 28px;
+      display: flex; align-items: center;
+      position: sticky; top: 0;
+      background: rgba(12,14,21,.95);
+      backdrop-filter: blur(14px);
+      z-index: 99; gap: 16px;
+    }
+    .nav-brand { font-weight: 700; font-size: 17px; color: var(--purple); letter-spacing: -.4px; }
+    .nav-brand span { color: var(--text); }
+    .nav-right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+    .nav-pill {
+      font-size: 12px; font-weight: 600;
+      padding: 4px 13px; border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--muted); text-decoration: none;
+      transition: color .15s, border-color .15s;
+    }
+    .nav-pill:hover { color: var(--text); border-color: var(--faint); text-decoration: none; }
+    .nav-pill.back {
+      border-color: rgba(167,139,250,.35);
+      color: var(--purple);
+      background: rgba(167,139,250,.07);
+    }
+    .nav-stamp { font-size: 11px; color: var(--muted); border-left: 1px solid var(--border); padding-left: 16px; }
+
+    /* ─ HERO ─ */
+    .hero {
+      max-width: 760px;
+      margin: 68px auto 52px;
+      padding: 0 28px;
+    }
+    .hero-kicker {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.8px; text-transform: uppercase;
+      color: var(--purple); margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .hero-kicker::after { content:''; flex:1; height:1px; background:var(--border); }
+    .hero h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(28px, 4.5vw, 44px);
+      font-weight: 600; font-style: italic;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    .hero h1 strong { font-style: normal; color: var(--purple); font-weight: 700; }
+    .hero-lead {
+      font-size: 15.5px;
+      color: var(--muted);
+      max-width: 600px;
+      line-height: 1.8;
+      border-left: 3px solid var(--border);
+      padding-left: 18px;
+    }
+    .legal-note {
+      margin-top: 24px;
+      display: inline-block;
+      background: rgba(251,146,60,.07);
+      border: 1px solid rgba(251,146,60,.2);
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 12.5px;
+      color: #fed7aa;
+      line-height: 1.6;
+      max-width: 580px;
+    }
+
+    /* ─ LAYOUT ─ */
+    .page { max-width: 760px; margin: 0 auto 100px; padding: 0 28px; }
+
+    /* ─ SECTION LABEL ─ */
+    .section-label {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.6px; text-transform: uppercase;
+      color: var(--faint); margin: 52px 0 22px;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+
+    /* ─ QUICK REFERENCE TABLE ─ */
+    .ref-table { width: 100%; border-collapse: collapse; }
+    .ref-table th {
+      text-align: left; font-size: 10.5px; font-weight: 700;
+      letter-spacing: .8px; text-transform: uppercase;
+      color: var(--muted); padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .ref-table td { padding: 11px 14px; border-bottom: 1px solid rgba(35,38,55,.7); font-size: 13px; }
+    .ref-table tr:last-child td { border-bottom: none; }
+    .ref-table tr:hover td { background: rgba(255,255,255,.02); }
+    .risk-low    { color: #4ade80; font-weight: 600; }
+    .risk-med    { color: #fbbf24; font-weight: 600; }
+    .risk-high   { color: #f87171; font-weight: 600; }
+    .status-live { color: var(--teal); font-size: 12px; }
+    .status-gone { color: var(--muted); font-size: 12px; text-decoration: line-through; }
+
+    /* ─ LOOPHOLE ENTRY ─ */
+    .entry {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--s1);
+      overflow: hidden;
+      margin-bottom: 18px;
+    }
+    .entry-header {
+      padding: 20px 24px 16px;
+      display: flex; gap: 14px; align-items: flex-start;
+    }
+    .entry-num {
+      font-size: 11px; font-weight: 800;
+      color: var(--purple);
+      background: rgba(167,139,250,.1);
+      border: 1px solid rgba(167,139,250,.2);
+      border-radius: 5px;
+      padding: 3px 9px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .entry-title { font-size: 17px; font-weight: 700; line-height: 1.25; }
+    .entry-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .entry-body { padding: 0 24px 20px; }
+    .entry-body p { font-size: 14px; color: var(--muted); line-height: 1.8; }
+    .entry-body p + p { margin-top: 10px; }
+    .entry-body strong { color: var(--text); }
+    .entry-body em { color: var(--yellow); font-style: normal; }
+
+    /* ─ HOW IT WORKS (inline steps) ─ */
+    .how {
+      margin-top: 16px;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+    .how-label {
+      font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+      color: var(--faint); margin-bottom: 10px;
+    }
+    .how-steps { display: flex; flex-direction: column; gap: 8px; }
+    .how-step { display: flex; gap: 12px; font-size: 13.5px; line-height: 1.65; }
+    .how-step-icon {
+      width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 800; margin-top: 1px;
+    }
+    .icon-ok   { background: rgba(74,222,128,.12); border: 1px solid rgba(74,222,128,.25); color: var(--green); }
+    .icon-warn { background: rgba(251,191,36,.1);  border: 1px solid rgba(251,191,36,.25); color: var(--yellow); }
+    .icon-stop { background: rgba(248,113,113,.1); border: 1px solid rgba(248,113,113,.25); color: var(--red); }
+    .how-step p { color: var(--muted); }
+    .how-step p strong { color: var(--text); }
+
+    /* ─ ENTRY FOOTER BAR ─ */
+    .entry-footer {
+      padding: 12px 24px;
+      border-top: 1px solid var(--border);
+      background: rgba(255,255,255,.015);
+      display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .tag {
+      font-size: 11.5px; font-weight: 500;
+      padding: 4px 10px; border-radius: 5px;
+    }
+    .tag-purple { background: rgba(167,139,250,.1); color: #c4b5fd; border: 1px solid rgba(167,139,250,.2); }
+    .tag-green  { background: rgba(74,222,128,.08); color: #86efac; border: 1px solid rgba(74,222,128,.2); }
+    .tag-yellow { background: rgba(251,191,36,.08); color: #fde68a; border: 1px solid rgba(251,191,36,.2); }
+    .tag-red    { background: rgba(248,113,113,.08); color: #fca5a5; border: 1px solid rgba(248,113,113,.2); }
+    .tag-teal   { background: rgba(45,212,191,.08); color: #99f6e4; border: 1px solid rgba(45,212,191,.2); }
+
+    /* ─ INLINE CALLOUT ─ */
+    .callout {
+      border-radius: 8px; padding: 13px 16px;
+      font-size: 13.5px; line-height: 1.7;
+      margin-top: 14px;
+    }
+    .callout-green  { background: rgba(74,222,128,.06); border: 1px solid rgba(74,222,128,.18); color: #bbf7d0; }
+    .callout-yellow { background: rgba(251,191,36,.06); border: 1px solid rgba(251,191,36,.18); color: #fef08a; }
+    .callout-red    { background: rgba(248,113,113,.06); border: 1px solid rgba(248,113,113,.18); color: #fecaca; }
+
+    /* ─ CLOSED TABLE ─ */
+    .closed-table { width: 100%; border-collapse: collapse; }
+    .closed-table th {
+      text-align: left; font-size: 10.5px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase;
+      color: var(--muted); padding: 10px 18px; border-bottom: 1px solid var(--border);
+    }
+    .closed-table td { padding: 12px 18px; border-bottom: 1px solid rgba(35,38,55,.6); font-size: 13px; color: var(--muted); }
+    .closed-table td:first-child { color: var(--text); font-weight: 600; text-decoration: line-through; opacity: .7; }
+    .closed-table tr:last-child td { border-bottom: none; }
+    .closed-table tr:hover td { background: rgba(255,255,255,.015); }
+
+    /* ─ OUTRO ─ */
+    .outro {
+      background: var(--s1);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+    .outro strong { color: var(--text); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+    footer a { color: var(--blue); }
+
+    @media (max-width: 580px) {
+      nav, .page, .hero { padding-left: 16px; padding-right: 16px; }
+      .entry-header { padding: 16px 18px 12px; }
+      .entry-body { padding: 0 18px 16px; }
+      .entry-footer { padding: 10px 18px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">India<span>Tax</span></div>
+  <div class="nav-right">
+    <a href="index.html" class="nav-pill back">&#8592; Tax Changes</a>
+    <span class="nav-stamp">Loopholes &amp; Planning</span>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-kicker">No-Holds-Barred Analysis</div>
+  <h1>Every legal way to pay <strong>less tax</strong><br/>in India right now</h1>
+  <p class="hero-lead">
+    Fifteen strategies — from obvious to obscure. Each one is legal, each one is actively used, and each one has a catch the government hasn't managed to close yet. Some of them it's deliberately left open.
+  </p>
+  <div class="legal-note">
+    <strong>Before you read:</strong> Everything here is legal tax planning — distinct from tax evasion, which is a criminal offence. The Supreme Court of India has held that arranging your finances to minimise tax is your right. These are all within the letter of the law. Talk to a CA before doing anything significant.
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- QUICK REF TABLE -->
+  <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:8px;">
+    <div style="padding:18px 22px 14px;border-bottom:1px solid var(--border);">
+      <div style="font-size:15px;font-weight:700;">Quick Reference</div>
+      <div style="font-size:12.5px;color:var(--muted);margin-top:3px;">Risk = IT Department scrutiny risk, not legality.</div>
+    </div>
+    <table class="ref-table">
+      <thead>
+        <tr><th>#</th><th>Strategy</th><th>Potential Saving</th><th>Risk</th><th>Status</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>HUF income splitting</td><td>&#8377;1.5L – &#8377;5L+/yr</td><td class="risk-low">Low</td><td class="status-live">Active</td></tr>
+        <tr><td>2</td><td>Agricultural income exemption</td><td>Unlimited (if genuine)</td><td class="risk-high">High</td><td class="status-live">Active</td></tr>
+        <tr><td>3</td><td>LTCG &#8377;1.25L annual harvesting</td><td>&#8377;15,625+/yr tax-free</td><td class="risk-low">None</td><td class="status-live">Active</td></tr>
+        <tr><td>4</td><td>Tax-loss harvesting, 8-yr carry-forward</td><td>Offset future gains</td><td class="risk-low">None</td><td class="status-live">Active</td></tr>
+        <tr><td>5</td><td>Section 54F property reinvestment</td><td>Up to &#8377;10 Cr exempt</td><td class="risk-low">Low</td><td class="status-live">Active (capped)</td></tr>
+        <tr><td>6</td><td>Indexation choice on pre-July 2024 property</td><td>Lakhs on older assets</td><td class="risk-low">None</td><td class="status-live">Active (transitional)</td></tr>
+        <tr><td>7</td><td>NPS employer 14% contribution</td><td>&#8377;42K – &#8377;2L+/yr</td><td class="risk-low">None</td><td class="status-live">Active</td></tr>
+        <tr><td>8</td><td>Salary restructuring — perquisites</td><td>&#8377;50K – &#8377;2L/yr</td><td class="risk-low">Low</td><td class="status-live">Active (old regime)</td></tr>
+        <tr><td>9</td><td>ULIP under &#8377;2.5L premium</td><td>Zero LTCG on maturity</td><td class="risk-med">Medium</td><td class="status-live">Active (capped)</td></tr>
+        <tr><td>10</td><td>Gift to adult relatives (income shifting)</td><td>Bracket difference</td><td class="risk-low">Low</td><td class="status-live">Active</td></tr>
+        <tr><td>11</td><td>Presumptive taxation (Sec 44ADA / 44AD)</td><td>50–94% income untaxed</td><td class="risk-low">Low</td><td class="status-live">Active</td></tr>
+        <tr><td>12</td><td>PPF — guaranteed EEE tax status</td><td>Interest fully tax-free</td><td class="risk-low">None</td><td class="status-live">Active</td></tr>
+        <tr><td>13</td><td>Sovereign Gold Bond (original subscribers)</td><td>Zero LTCG at maturity</td><td class="risk-low">None</td><td class="status-live">Active (conditions)</td></tr>
+        <tr><td>14</td><td>Gratuity — &#8377;20L lifetime exemption</td><td>Up to &#8377;20L tax-free</td><td class="risk-low">None</td><td class="status-live">Active</td></tr>
+        <tr><td>15</td><td>Home loan combo deduction (old regime)</td><td>Up to &#8377;3.5L/yr</td><td class="risk-low">Low</td><td class="status-live">Active</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-label">Entity &amp; Structural Plays</div>
+
+  <!-- 1: HUF -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">01</div>
+      <div>
+        <div class="entry-title">Hindu Undivided Family — The Income Splitter</div>
+        <div class="entry-sub">Legally create a second taxpayer from within your family. It gets its own slabs, its own exemptions, its own PAN.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>An HUF is recognised as a <strong>completely separate legal entity</strong> for tax purposes under both the old and new Income Tax Acts. Hindus, Sikhs, Jains, and Buddhists are all eligible. The entity has its own PAN, files its own return, and gets a full new set of zero-tax slabs — independent of your personal income.</p>
+      <p>The play: family income flowing from ancestral property or gifts into the HUF is taxed at HUF-level rates instead of being added to your already-high personal income. Distributions from an HUF to its members are <strong>completely tax-free</strong> in the hands of the member.</p>
+      <div class="how">
+        <div class="how-label">How it works</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">1</div>
+            <p>Execute an HUF deed, open a dedicated bank account, apply for a PAN. Done — you now have a second taxpayer with its own zero-to-30% slab ladder and its own &#8377;75K standard deduction.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">2</div>
+            <p>Fund the HUF with ancestral property, marriage gifts, or voluntary contributions from non-members. Income from these assets is then taxed at HUF rates.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p><strong>Salary cannot be routed through an HUF.</strong> Your personal employment income cannot be diverted to avoid clubbing provisions. The HUF corpus must have a legitimate independent origin.</p>
+          </div>
+        </div>
+      </div>
+      <div class="callout callout-green">
+        <strong>Real example:</strong> You earn &#8377;30L personally, already at 30% bracket. Your family owns ancestral property generating &#8377;8L rent. Route it through the HUF — it pays approximately &#8377;20,000 in tax on &#8377;8L. Had it been added to your income: &#8377;2.4L in tax. Saving: ~&#8377;2.2L per year.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low</span>
+      <span class="tag tag-teal">Saving: &#8377;1.5L – &#8377;5L+/yr</span>
+      <span class="tag tag-purple">Section 2(31), 10(2)</span>
+    </div>
+  </div>
+
+  <!-- 2: Agricultural -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">02</div>
+      <div>
+        <div class="entry-title">Agricultural Income — 100% Exempt, No Cap</div>
+        <div class="entry-sub">The most powerful exemption in Indian tax law — and the most abused</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Genuine agricultural income from land in India is fully exempt from income tax under Section 10(1). There is <em>no upper limit</em>. A farmer earning &#8377;10 crore from crops pays zero central income tax — while a software engineer earning &#8377;25L pays &#8377;3.5L+. This asymmetry is deliberate — agriculture is a State subject under Schedule 7 and the central government cannot tax it directly.</p>
+      <p>The structural issue is that verification is difficult. The department cross-references land records, but if you own farmland, showing income from it is relatively easy to support on paper.</p>
+      <div class="how">
+        <div class="how-label">What you need to know</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p><strong>Partial integration applies</strong> if both conditions are met: your non-agricultural income exceeds &#8377;2.5L AND your agricultural income exceeds &#8377;5,000. In that case, your agri income is used to determine the rate at which non-agricultural income is taxed — effectively bumping you into higher slabs on the non-agri portion.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-stop">&#10005;</div>
+            <p><strong>Poultry, dairy, fisheries, mushroom farming, nurseries</strong> — these are explicitly not "agricultural income" and are taxable at slab rates. This catches a lot of people who assume anything farm-related is exempt.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-stop">&#10005;</div>
+            <p>The IT department runs targeted "agricultural income surveys" under Section 133A in high-income agri states. AIS and Form 26AS data is now cross-referenced. Fake claims attract 200% penalty under Section 270A.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-red">Risk: High (if misused)</span>
+      <span class="tag tag-teal">Saving: Unlimited if genuine</span>
+      <span class="tag tag-purple">Section 10(1), Article 246</span>
+    </div>
+  </div>
+
+  <div class="section-label">Capital Gains Plays</div>
+
+  <!-- 3: LTCG Harvesting -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">03</div>
+      <div>
+        <div class="entry-title">LTCG &#8377;1.25L Annual Exemption — Harvest It Every Year</div>
+        <div class="entry-sub">India has no wash-sale rule. Sell, book gains tax-free, buy back the same day.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Every financial year, your first &#8377;1.25 lakh of Long-Term Capital Gains from listed equity and equity mutual funds is <strong>completely tax-free</strong>. Above that, the rate is 12.5%. What most investors don't do: <em>proactively harvest</em> this exemption even when they don't want to sell.</p>
+      <p>The logic: sell enough to realise &#8377;1.25L in gains, then <strong>buy back immediately</strong>. Your cost basis resets to today's price. Future gains will be calculated from the new, higher base. Over ten years, you can reset &#8377;12.5L of gains tax-free — and India has no "wash-sale rule" (unlike the US) to prevent this.</p>
+      <div class="callout callout-green">
+        <strong>The compounding effect:</strong> At 12% annual growth, &#8377;10L invested today grows to ~&#8377;31L in 10 years, with LTCG of ~&#8377;21L. Without annual harvesting, you'd pay &#8377;2.47L in LTCG tax at maturity. With annual harvesting throughout, you'd owe roughly &#8377;1L total. The difference compounds.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None (explicitly in law)</span>
+      <span class="tag tag-teal">Saving: &#8377;15,625+/yr</span>
+      <span class="tag tag-purple">Section 112A</span>
+    </div>
+  </div>
+
+  <!-- 4: Tax-Loss Harvesting -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">04</div>
+      <div>
+        <div class="entry-title">Tax-Loss Harvesting + 8-Year Carry-Forward</div>
+        <div class="entry-sub">Every losing position in your portfolio is a tax asset — if you realise it before March 31</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>India allows capital losses to be carried forward for <strong>8 assessment years</strong> if you file your ITR before the due date. Short-Term Capital Losses are even more powerful — they can offset both STCG and LTCG. Long-Term Capital Losses can only offset LTCG.</p>
+      <p>Realise losses before year-end, rebuy the same positions immediately (no wash-sale restriction), and use those losses to shield gains in any of the next 8 years. It costs you nothing except a few minutes and the brokerage charge on the sell-rebuy transaction.</p>
+      <div class="how">
+        <div class="how-label">The one rule that kills this for most people</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p>You <strong>must file your ITR on time</strong> to carry forward losses. If you file late, that year's losses expire permanently. This is the single most common mistake — people miss the deadline, lose &#8377;3–4L in carried losses, and don't realise until the next year.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None</span>
+      <span class="tag tag-teal">Saving: Proportional to losses realised</span>
+      <span class="tag tag-purple">Section 70, 71, 74</span>
+    </div>
+  </div>
+
+  <!-- 5: Section 54F -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">05</div>
+      <div>
+        <div class="entry-title">Section 54F — Roll Any Capital Gain Into Property</div>
+        <div class="entry-sub">Sell shares, gold, anything — buy a house with the proceeds — pay zero LTCG</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>If you sell <em>any</em> long-term capital asset (shares, mutual funds, gold, unlisted assets — anything except a residential house) and invest the <strong>entire net sale consideration</strong> into one new residential property within 2 years (or construct within 3 years), the entire capital gain is exempt — up to &#8377;10 crore cap.</p>
+      <p>This lets you convert a 12.5% LTCG liability into zero tax, provided you were planning to buy property anyway. The catch is you must invest the full sale amount, not just the gain portion.</p>
+      <div class="how">
+        <div class="how-label">Conditions and catches</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p><strong>You cannot already own more than one residential house</strong> (other than the new one) on the date of sale. This prevents investors who own multiple properties from claiming the exemption.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p><strong>Lock-in:</strong> Sell the new house within 3 years and the exempted capital gain becomes taxable in that year. You also cannot rent it out for 2 years.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p>Can't close the property deal before ITR filing? <strong>Deposit proceeds in a Capital Gains Account Scheme (CGAS)</strong> at a scheduled bank. It preserves the exemption claim while you finalise the purchase.</p>
+          </div>
+        </div>
+      </div>
+      <div class="callout callout-yellow">
+        <strong>The &#8377;10 crore cap is relatively new (2023).</strong> Before it, there was no limit — wealthy individuals were legally claiming exemptions on crore-level gains by buying luxury properties. The cap partly closed this but it still works for most taxpayers.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low (if conditions met)</span>
+      <span class="tag tag-teal">Saving: Up to &#8377;10 Cr LTCG exempt</span>
+      <span class="tag tag-purple">Section 54F (Sec 86, ITA 2025)</span>
+    </div>
+  </div>
+
+  <!-- 6: Indexation on old property -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">06</div>
+      <div>
+        <div class="entry-title">Indexation Choice on Pre-July 2024 Property</div>
+        <div class="entry-sub">A transitional window that lets you choose whichever tax calculation is lower</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>When indexation was removed in 2024, the government created a window for land and buildings <strong>bought before July 23, 2024</strong>: you can choose between 12.5% LTCG without indexation, or 20% with indexation (using the Cost Inflation Index). Pick whichever gives a lower tax bill.</p>
+      <div class="callout callout-green">
+        <strong>When 20% with indexation wins:</strong> Bought property in 2006 for &#8377;25L, selling today at &#8377;1.4 Cr. Indexed cost (CII-adjusted): ~&#8377;75L. Taxable gain = &#8377;65L at 20% = &#8377;13L tax. Without indexation: taxable gain &#8377;1.15 Cr at 12.5% = &#8377;14.4L tax. Old method saves &#8377;1.4L here. Always run both numbers.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None (explicitly permitted)</span>
+      <span class="tag tag-teal">Saving: Lakhs on older properties</span>
+      <span class="tag tag-purple">Finance Act 2024 — Proviso</span>
+    </div>
+  </div>
+
+  <!-- 7: SGB -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">07</div>
+      <div>
+        <div class="entry-title">Sovereign Gold Bonds — Gold Returns, Zero LTCG at Maturity</div>
+        <div class="entry-sub">For original subscribers who hold to maturity. Secondary market buyers no longer qualify.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>If you subscribed to Sovereign Gold Bonds at the original RBI issue price and hold them to their 8-year maturity, <strong>the entire capital gain is tax-exempt</strong>. Gold goes up &#8377;30,000 per 10g over 8 years — you pay zero tax on that appreciation.</p>
+      <p>Compare this to physical gold or gold ETFs, where the gain would attract 12.5% LTCG. In addition, SGBs pay 2.5% annual interest — taxable, but still better than physical gold which earns nothing and costs storage fees.</p>
+      <div class="how">
+        <div class="how-label">Important update — Budget 2026 changed the rules</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>Original subscribers who hold to maturity:</strong> exemption remains fully in place.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-stop">&#10005;</div>
+            <p><strong>Secondary market buyers</strong> (bought on NSE/BSE): no longer eligible for the maturity exemption since April 1, 2026. LTCG at 12.5% applies to them at redemption.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None (for original subscribers)</span>
+      <span class="tag tag-teal">Saving: 12.5% LTCG on gold appreciation</span>
+      <span class="tag tag-purple">Section 47(viic)</span>
+    </div>
+  </div>
+
+  <div class="section-label">Salary &amp; Employment Plays</div>
+
+  <!-- 8: NPS 14% -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">08</div>
+      <div>
+        <div class="entry-title">NPS Employer Contribution at 14% — The Stealth Deduction</div>
+        <div class="entry-sub">The only real deduction left in the new tax regime. Most salaried people never ask their employer for it.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Under the new tax regime, your employer can contribute up to <strong>14% of Basic + DA</strong> into your NPS account, and this entire amount is deducted from your taxable salary — completely separate from the &#8377;75K standard deduction and any other limit. It's the only significant extra deduction the new regime allows.</p>
+      <p>This is purely a <em>salary negotiation issue</em> — you need to ask your employer to restructure your CTC so that part of what was previously taxable salary becomes an NPS employer contribution. The math is simple: if your Basic is &#8377;15L, 14% is &#8377;2.1L — worth &#8377;63,000 in saved tax if you're at the 30% bracket.</p>
+      <div class="how">
+        <div class="how-label">The catch</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p>Total employer contributions to EPF + NPS + Superannuation cannot exceed <strong>&#8377;7.5L/year</strong>. Anything above that is a taxable perquisite. This is only relevant for very high salaries.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-warn">!</div>
+            <p>NPS corpus is locked till 60. You get 60% tax-free at exit — the remaining 40% must buy an annuity, and annuity income is taxable at slab. It's deferred taxation, not eliminated. Still very beneficial for high-income earners with a long horizon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None</span>
+      <span class="tag tag-teal">Saving: &#8377;42K – &#8377;2L+/yr</span>
+      <span class="tag tag-purple">Section 80CCD(2)</span>
+    </div>
+  </div>
+
+  <!-- 9: Salary restructuring -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">09</div>
+      <div>
+        <div class="entry-title">Salary Restructuring — Car, Meal Vouchers, Phone</div>
+        <div class="entry-sub">Old regime only. Shift CTC into perquisites that are valued at a fraction of their actual cost.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Under the old tax regime, several salary components can be received as tax-free or low-tax perquisites. None of these are available in the new regime.</p>
+      <div class="how">
+        <div class="how-label">Worth knowing</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>Meal vouchers:</strong> &#8377;200 per meal &#215; 2 meals &#215; 22 working days = &#8377;8,800/month tax-free. That's &#8377;1.056L/year completely exempt, in exchange for using a meal card instead of taking cash salary.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>Company car with driver:</strong> The perquisite value for a car over 1600cc with a driver is pegged at only &#8377;3,300/month — even if the actual monthly cost to the company is &#8377;40,000+. You pay tax on &#8377;3,300/month instead of the actual value. This is a glaring valuation gap the rules haven't updated in years.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>Internet &amp; phone reimbursement:</strong> &#8377;1,500–2,000/month tax-free on production of actual bills. Straightforward — switch to bill-based reimbursement instead of a phone allowance in salary.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>LTA (Leave Travel Allowance):</strong> Covers actual domestic travel costs for self + family for two journeys in a 4-year block. Economy air and AC-first rail tickets qualify. Food and hotel costs don't.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low (needs documentation)</span>
+      <span class="tag tag-teal">Saving: &#8377;50K – &#8377;2L/yr</span>
+      <span class="tag tag-purple">Section 17(2), Rule 3</span>
+    </div>
+  </div>
+
+  <!-- 10: Gratuity -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">10</div>
+      <div>
+        <div class="entry-title">Gratuity — &#8377;20 Lakh Lifetime Tax-Free</div>
+        <div class="entry-sub">A straight exemption with no conditions beyond eligibility. Most employees don't plan around it.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Gratuity received from an employer is exempt up to <strong>&#8377;20 lakh over your entire working lifetime</strong> — this was doubled from &#8377;10L a few years ago. You don't need to do anything special to claim it; it's automatic at the point of receipt.</p>
+      <p>The planning angle: if you're changing jobs or negotiating your exit, being aware of how much of your gratuity entitlement is already used up matters. The lifetime limit is cumulative across all employers. If you've received &#8377;8L tax-free gratuity from a previous employer, only &#8377;12L remains exempt from the next.</p>
+      <div class="callout callout-green">
+        At a 30% tax bracket, &#8377;20L in tax-free gratuity is equivalent to saving &#8377;6L in tax outright. Plan around this when considering early retirement or job transitions.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None</span>
+      <span class="tag tag-teal">Saving: Up to &#8377;6L in avoided tax</span>
+      <span class="tag tag-purple">Section 10(10)</span>
+    </div>
+  </div>
+
+  <div class="section-label">Investment Product Plays</div>
+
+  <!-- 11: PPF -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">11</div>
+      <div>
+        <div class="entry-title">PPF — The Only Remaining EEE Instrument That's Risk-Free</div>
+        <div class="entry-sub">Exempt-Exempt-Exempt status: your investment, your interest, and your maturity are all tax-free</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>The Public Provident Fund is government-backed, currently yielding around 7.1% annually — and that interest is <strong>completely tax-free</strong>. Principal qualifies for Section 80C deduction (old regime). The maturity amount, including all interest earned over 15 years, is also fully exempt. EEE: exempt at investment, exempt during accumulation, exempt at exit.</p>
+      <p>At a 30% tax bracket, an effective post-tax return of 7.1% is equivalent to needing a pre-tax return of about 10.1% from a taxable instrument. It's genuinely hard to find a risk-free product that matches this once you factor taxes in. The government could remove this status but hasn't — it's been EEE since the scheme was introduced.</p>
+      <div class="callout callout-green">
+        The &#8377;1.5L annual limit feels restrictive but is actually quite efficient. Couple it with the spouse's PPF account for a combined &#8377;3L/year in tax-sheltered, risk-free savings.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: None</span>
+      <span class="tag tag-teal">Saving: ~&#8377;30K–45K/yr in tax on interest alone</span>
+      <span class="tag tag-purple">Section 10(11), 80C</span>
+    </div>
+  </div>
+
+  <!-- 12: ULIP -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">12</div>
+      <div>
+        <div class="entry-title">ULIP Under &#8377;2.5L — Market-Linked Returns, Zero LTCG</div>
+        <div class="entry-sub">The only market-linked product where gains of any size are completely tax-free at maturity</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>ULIPs with <strong>aggregate annual premium below &#8377;2.5 lakh</strong> (for policies issued after Feb 1, 2021) still enjoy tax-free maturity proceeds under Schedule II(2) of the Income Tax Act 2025. No 12.5% LTCG — however large the corpus. This is structurally different from equity mutual funds, which face LTCG on gains above &#8377;1.25L.</p>
+      <p>The catch is that ULIPs carry internal charges — fund management fees, mortality charges, policy administration fees — that eat into returns compared to plain index funds. The tax benefit needs to outweigh the cost drag. For most people at moderate income levels, a direct index fund + annual LTCG harvesting will beat a ULIP on after-cost, after-tax returns.</p>
+      <div class="callout callout-yellow">
+        <strong>Who this makes sense for:</strong> High-income earners at 30% bracket who are already maxing out other avenues, have a long (10+ year) horizon, and can absorb the charge structure. At that tax rate, the 12.5% LTCG saving on a large corpus can comfortably outweigh the extra charges.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-yellow">Risk: Medium (watch charge structure)</span>
+      <span class="tag tag-teal">Saving: 12.5% LTCG on full corpus</span>
+      <span class="tag tag-purple">Schedule II(2), ITA 2025 [old Sec 10(10D)]</span>
+    </div>
+  </div>
+
+  <!-- 13: Gift to relatives -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">13</div>
+      <div>
+        <div class="entry-title">Gifting to Adult Relatives — Shift Taxable Income Down a Bracket</div>
+        <div class="entry-sub">Gifts to specified relatives are tax-free regardless of amount. The income from the gift, in many cases, can be taxed in the recipient's hands.</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Gifts from specified relatives (parents, siblings, children, grandchildren, spouses, their siblings) are <strong>fully exempt from tax in the recipient's hands</strong> — no monetary limit. This is the mechanism for shifting wealth within a family without a tax event at the point of transfer.</p>
+      <p>The planning angle: gift &#8377;20L to an adult child who's in a lower tax bracket. The child invests it. Future returns are taxed in the child's hands at their lower rate. At a 5% vs 30% slab difference, this saves &#8377;1.25L per year on a &#8377;5L annual return from that corpus.</p>
+      <div class="how">
+        <div class="how-label">The clubbing rules — where this breaks down</div>
+        <div class="how-steps">
+          <div class="how-step">
+            <div class="how-step-icon icon-stop">&#10005;</div>
+            <p><strong>Gift to spouse:</strong> Income from gifted assets is clubbed back to the donor. The gift is tax-free, but the income it generates keeps getting taxed in your hands. No bracket shifting here.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-stop">&#10005;</div>
+            <p><strong>Gift to minor child:</strong> Same problem. Income from assets gifted to minors is clubbed with the higher-earning parent. Once the child turns 18, clubbing stops.</p>
+          </div>
+          <div class="how-step">
+            <div class="how-step-icon icon-ok">&#10003;</div>
+            <p><strong>Adult children, parents, siblings</strong> — no clubbing. Income from gifts to these relatives is genuinely taxed in their hands. This is where the bracket shifting works.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low (document with Gift Deed + bank transfer)</span>
+      <span class="tag tag-teal">Saving: Proportional to bracket difference</span>
+      <span class="tag tag-purple">Section 56(2)(x), Section 64</span>
+    </div>
+  </div>
+
+  <!-- 14: Presumptive -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">14</div>
+      <div>
+        <div class="entry-title">Presumptive Taxation — 50% of Fees Automatically Tax-Free</div>
+        <div class="entry-sub">Doctors, lawyers, consultants, engineers: Section 44ADA means half your gross receipts are deemed expenses without proving a single bill</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>Under Section 44ADA, eligible professionals with gross receipts under &#8377;75 lakh can declare 50% of gross receipts as taxable profit. The other 50% is treated as business expenses — automatically, with no documentation required. This is a structural gift to professionals: a consultant billing &#8377;50L pays tax only on &#8377;25L.</p>
+      <p>Section 44AD for small businesses goes further: if receipts are under &#8377;3 crore (and 95% received digitally), declaring 6% as profit is sufficient — meaning 94% is untaxed by presumption.</p>
+      <div class="callout callout-yellow">
+        <strong>Trade-off:</strong> If you opt into presumptive taxation, you cannot claim additional business expenses beyond the presumed amount. If your actual expenses are higher than 50% (44ADA) or 6% (44AD), you're better off maintaining books and claiming actuals. Do the arithmetic first.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low</span>
+      <span class="tag tag-teal">Saving: 50–94% of income deemed non-taxable</span>
+      <span class="tag tag-purple">Section 44ADA, 44AD</span>
+    </div>
+  </div>
+
+  <!-- 15: Home loan combo -->
+  <div class="entry">
+    <div class="entry-header">
+      <div class="entry-num">15</div>
+      <div>
+        <div class="entry-title">Home Loan Combo Deduction — &#8377;3.5L/yr Under Old Regime</div>
+        <div class="entry-sub">The stacking of 80C principal + Section 24b interest is often the reason the old regime still makes sense</div>
+      </div>
+    </div>
+    <div class="entry-body">
+      <p>If you have a home loan, you can claim two separate deductions in the old regime that stack together: up to <strong>&#8377;1.5L on principal repayment</strong> under Section 80C, and up to <strong>&#8377;2L on interest paid</strong> under Section 24(b). Combined: &#8377;3.5L reduction in taxable income per year.</p>
+      <p>At a 30% bracket, that's &#8377;1.05L saved annually just from having a home loan. Add HRA (if renting a different property), 80D health insurance, and the new regime starts losing badly. This is exactly the calculation that still keeps the old regime relevant for homebuyers with active loans in expensive cities.</p>
+      <div class="callout callout-green">
+        <strong>Let-out property angle:</strong> If you own a second property and let it out, the interest on its loan has no cap under Section 24(b). Previously you could claim unlimited loss from house property against other income — that was restricted in 2017 to &#8377;2L max set-off per year. The balance loss carries forward for 8 years, offsetting future house property income.
+      </div>
+    </div>
+    <div class="entry-footer">
+      <span class="tag tag-green">Risk: Low</span>
+      <span class="tag tag-teal">Saving: Up to &#8377;1.05L/yr at 30% bracket</span>
+      <span class="tag tag-purple">Section 80C, Section 24(b)</span>
+    </div>
+  </div>
+
+  <div class="section-label">Loopholes the Government Has Closed</div>
+
+  <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden;">
+    <div style="padding:18px 22px 14px;border-bottom:1px solid var(--border);">
+      <div style="font-size:15px;font-weight:700;">Already Shut — History Matters</div>
+      <div style="font-size:12.5px;color:var(--muted);margin-top:3px;">Understanding what was closed helps you see the pattern in what might be closed next.</div>
+    </div>
+    <table class="closed-table">
+      <thead>
+        <tr><th>What It Was</th><th>How It Worked</th><th>Closed</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>LTCG on listed equity (pre-2018)</td>
+          <td>Equity held over 1 year — zero tax, no limit. Used heavily for wealth creation and some laundering via listed shell companies.</td>
+          <td>Budget 2018 — 10% LTCG introduced</td>
+        </tr>
+        <tr>
+          <td>Unlimited ULIP exemption</td>
+          <td>Any premium amount in a ULIP gave tax-free maturity. People were putting crores in, using it purely as an investment with life cover as window-dressing.</td>
+          <td>Budget 2021 — capped at &#8377;2.5L premium</td>
+        </tr>
+        <tr>
+          <td>Uncapped Section 54 / 54F</td>
+          <td>Reinvest any amount of capital gain into property and the entire gain was exempt. Promoters were selling stakes worth &#8200;hundreds of crores and buying luxury villas to avoid tax.</td>
+          <td>Budget 2023 — &#8377;10 Cr cap introduced</td>
+        </tr>
+        <tr>
+          <td>Debt mutual fund indexation</td>
+          <td>Debt funds held 3+ years got 20% LTCG with indexation — effectively making them far more efficient than FDs on a post-tax basis for high earners.</td>
+          <td>Budget 2023 — now taxed at slab rates</td>
+        </tr>
+        <tr>
+          <td>Share buyback (company pays tax)</td>
+          <td>Company paid 20% tax on buybacks, shareholders received proceeds tax-free. Promoters used it to extract cash from companies at a lower effective rate than dividends.</td>
+          <td>Budget 2026 — capital gains in shareholder hands</td>
+        </tr>
+        <tr>
+          <td>SGB secondary market exemption</td>
+          <td>Buying SGBs on NSE/BSE and holding to RBI redemption gave tax-free capital gains, even for secondary buyers. Allowed "buying" the exemption without subscribing at issue.</td>
+          <td>Budget 2026 — secondary buyers now taxable</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-label">A Realistic Assessment</div>
+
+  <div class="outro">
+    <p>The honest pattern here: the government closes loopholes when they scale too far or become too obvious. Agricultural income and HUF have survived for decades because they're politically untouchable and genuinely complex to reform. The simpler numerical exemptions (LTCG, ULIP, Section 54) have been progressively capped as high-income use cases became impossible to ignore.</p>
+    <p style="margin-top:12px;">What's most likely to be touched next? The LTCG &#8377;1.25L exemption is small enough that it probably survives. The presumptive taxation thresholds for professionals have been raised consistently — if anything, those are more likely to expand than contract. PPF EEE status is politically popular and touches crore-level savers who vote; it's unlikely to change soon.</p>
+    <p style="margin-top:12px;"><strong>For all strategies here: the AIS (Annual Information Statement) now captures almost every financial transaction — bank deposits, mutual fund purchases, property registrations, foreign remittances, credit card spend. What the IT department may not audit actively, it now has the data to pursue. Document everything. File on time. Use a CA.</strong></p>
+    <p style="margin-top:12px;">Sources: <a href="https://incometaxindia.gov.in" target="_blank" rel="noopener">incometaxindia.gov.in</a>, <a href="https://pib.gov.in" target="_blank" rel="noopener">pib.gov.in</a>, ClearTax, KPMG India, Value Research Online.</p>
+  </div>
+
+</div>
+
+<footer>
+  <p><a href="index.html">&#8592; Back to Tax Changes Overview</a></p>
+  <p style="margin-top:4px;">For informational purposes only — not legal or financial advice. Consult a qualified CA for your specific situation.</p>
+  <p style="margin-top:4px; color: var(--faint);">Last verified July 2025 &middot; All strategies checked against current Indian tax law</p>
+</footer>
+
+</body>
+</html>

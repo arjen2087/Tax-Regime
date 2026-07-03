@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Tax Reform 2025 — What Actually Changed</title>
+  <meta name="description" content="A plain-language breakdown of every significant change to India's income tax regime from Budget 2025 and the new Income Tax Act 2025." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,600;1,500&amp;display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #0f1117;
+      --s1:      #181b24;
+      --s2:      #1e2130;
+      --border:  #272b38;
+      --orange:  #f97316;
+      --blue:    #60a5fa;
+      --green:   #4ade80;
+      --red:     #f87171;
+      --yellow:  #fbbf24;
+      --text:    #dde3ee;
+      --muted:   #7f8fa6;
+      --faint:   #3d4459;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ─ NAV ─ */
+    nav {
+      border-bottom: 1px solid var(--border);
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      position: sticky; top: 0;
+      background: rgba(15,17,23,.94);
+      backdrop-filter: blur(14px);
+      z-index: 99;
+      gap: 20px;
+    }
+    .nav-brand { font-weight: 700; font-size: 17px; color: var(--orange); letter-spacing: -.4px; }
+    .nav-brand span { color: var(--text); }
+    .nav-right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+    .nav-pill {
+      font-size: 12px; font-weight: 600;
+      padding: 4px 13px; border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--muted); text-decoration: none;
+      transition: color .15s, border-color .15s;
+    }
+    .nav-pill:hover { color: var(--text); border-color: var(--faint); text-decoration: none; }
+    .nav-pill.hot {
+      border-color: rgba(249,115,22,.4);
+      color: var(--orange);
+      background: rgba(249,115,22,.08);
+    }
+    .nav-stamp {
+      font-size: 11px; color: var(--muted);
+      border-left: 1px solid var(--border);
+      padding-left: 16px;
+    }
+
+    /* ─ HERO ─ */
+    .hero {
+      max-width: 760px;
+      margin: 72px auto 56px;
+      padding: 0 28px;
+    }
+    .hero-kicker {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.8px; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .hero-kicker::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .hero h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: clamp(30px, 4.5vw, 46px);
+      font-weight: 600; font-style: italic;
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+    .hero h1 strong { font-style: normal; color: var(--orange); font-weight: 700; }
+    .hero-lead {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 600px;
+      line-height: 1.8;
+      border-left: 3px solid var(--border);
+      padding-left: 18px;
+    }
+    .hero-meta {
+      margin-top: 28px;
+      display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+      font-size: 12px; color: var(--muted);
+    }
+    .live-dot {
+      display: flex; align-items: center; gap: 6px;
+      color: var(--green);
+    }
+    .live-dot::before {
+      content: '';
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--green);
+      animation: blink 2s ease infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.25} }
+
+    /* ─ LAYOUT ─ */
+    .page { max-width: 760px; margin: 0 auto 100px; padding: 0 28px; }
+
+    /* ─ SECTION LABEL ─ */
+    .section-label {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 1.6px; text-transform: uppercase;
+      color: var(--faint); margin: 48px 0 20px;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .section-label::after { content:''; flex:1; height:1px; background:var(--border); }
+
+    /* ─ SNAPSHOT ROW ─ */
+    .snapshot {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .snap {
+      background: var(--s1);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 16px;
+    }
+    .snap-val {
+      font-size: 28px; font-weight: 700;
+      color: var(--orange); letter-spacing: -1px;
+      line-height: 1;
+    }
+    .snap-label { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+
+    /* ─ SLAB TABLE ─ */
+    .slab-wrap {
+      background: var(--s1);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .slab-wrap-head {
+      padding: 18px 22px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .slab-wrap-head h2 { font-size: 16px; font-weight: 600; }
+    .slab-wrap-head p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .slab-note {
+      background: rgba(249,115,22,.06);
+      border-bottom: 1px solid rgba(249,115,22,.15);
+      padding: 11px 22px;
+      font-size: 13px; color: #fbd38d;
+      line-height: 1.6;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th {
+      text-align: left; font-size: 10px; font-weight: 700;
+      letter-spacing: .8px; text-transform: uppercase;
+      color: var(--muted); padding: 10px 22px;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 11px 22px; border-bottom: 1px solid rgba(39,43,56,.6); font-size: 13.5px; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(255,255,255,.02); }
+    .t-nil    { color: #4ade80; font-weight: 700; }
+    .t-5      { color: #86efac; font-weight: 700; }
+    .t-10     { color: #fde68a; font-weight: 700; }
+    .t-15     { color: #fbbf24; font-weight: 700; }
+    .t-20     { color: #fb923c; font-weight: 700; }
+    .t-25     { color: #f87171; font-weight: 700; }
+    .t-30     { color: #ef4444; font-weight: 700; }
+    .t-muted  { color: var(--muted); font-size: 13px; }
+
+    /* ─ PROSE BLOCK ─ */
+    .prose {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.85;
+    }
+    .prose strong { color: var(--text); }
+    .prose + .prose { margin-top: 12px; }
+    .prose em { color: var(--yellow); font-style: normal; }
+
+    /* ─ CHANGES LIST ─ */
+    .changes { display: flex; flex-direction: column; gap: 0; }
+    .change-row {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 14px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+    .change-row:last-child { border-bottom: none; }
+    .change-num {
+      font-size: 11px; font-weight: 800;
+      color: var(--orange);
+      margin-top: 2px;
+    }
+    .change-text { font-size: 14px; color: var(--muted); line-height: 1.75; }
+    .change-text strong { color: var(--text); }
+    .change-text .amount {
+      display: inline-block;
+      background: rgba(249,115,22,.1);
+      border: 1px solid rgba(249,115,22,.2);
+      border-radius: 4px;
+      padding: 1px 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--orange);
+      margin: 0 2px;
+    }
+
+    /* ─ BOX ─ */
+    .box {
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 13.5px;
+      line-height: 1.75;
+      margin-top: 20px;
+    }
+    .box-orange {
+      background: rgba(249,115,22,.07);
+      border: 1px solid rgba(249,115,22,.2);
+      color: #fed7aa;
+    }
+    .box-blue {
+      background: rgba(96,165,250,.07);
+      border: 1px solid rgba(96,165,250,.2);
+      color: #bfdbfe;
+    }
+    .box-green {
+      background: rgba(74,222,128,.06);
+      border: 1px solid rgba(74,222,128,.18);
+      color: #bbf7d0;
+    }
+
+    /* ─ TWO-COL COMPARE ─ */
+    .compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .compare-col {
+      border-radius: 10px;
+      padding: 18px;
+    }
+    .compare-col.new { background: rgba(74,222,128,.05); border: 1px solid rgba(74,222,128,.18); }
+    .compare-col.old { background: rgba(96,165,250,.05); border: 1px solid rgba(96,165,250,.18); }
+    .compare-col h3 { font-size: 13px; font-weight: 700; margin-bottom: 12px; }
+    .compare-col.new h3 { color: var(--green); }
+    .compare-col.old h3 { color: var(--blue); }
+    .compare-col li {
+      font-size: 13px; color: var(--muted);
+      list-style: none;
+      padding: 4px 0 4px 14px;
+      position: relative;
+      border-bottom: 1px solid rgba(255,255,255,.04);
+    }
+    .compare-col li:last-child { border-bottom: none; }
+    .compare-col.new li::before { content: '↳'; position: absolute; left: 0; color: var(--green); font-size: 11px; top: 5px; }
+    .compare-col.old li::before { content: '↳'; position: absolute; left: 0; color: var(--blue); font-size: 11px; top: 5px; }
+
+    /* ─ CAPITAL GAINS TABLE ─ */
+    .cg-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .cg-card {
+      background: var(--s1);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+    }
+    .cg-card h3 { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 10px; text-transform: uppercase; letter-spacing: .6px; }
+    .cg-rate { font-size: 32px; font-weight: 700; letter-spacing: -1px; line-height: 1; }
+    .cg-rate.orange { color: var(--orange); }
+    .cg-rate.red { color: var(--red); }
+    .cg-detail { font-size: 12.5px; color: var(--muted); margin-top: 8px; line-height: 1.6; }
+
+    /* ─ ITA 2025 ─ */
+    .ita-list { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+    .ita-item { display: flex; gap: 14px; font-size: 14px; }
+    .ita-tag {
+      flex-shrink: 0;
+      font-size: 10px; font-weight: 800;
+      letter-spacing: .5px; text-transform: uppercase;
+      background: rgba(96,165,250,.1);
+      color: var(--blue);
+      border: 1px solid rgba(96,165,250,.2);
+      border-radius: 5px;
+      padding: 3px 8px;
+      height: fit-content;
+      margin-top: 2px;
+    }
+    .ita-item p { color: var(--muted); line-height: 1.7; }
+    .ita-item p strong { color: var(--text); }
+
+    /* ─ FOOTER ─ */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 28px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+    footer a { color: var(--blue); }
+
+    @media (max-width: 580px) {
+      .snapshot { grid-template-columns: 1fr 1fr; }
+      .compare, .cg-grid { grid-template-columns: 1fr; }
+      nav { padding: 12px 16px; }
+      .page, .hero { padding: 0 16px; }
+      td, th { padding: 10px 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">India<span>Tax</span></div>
+  <div class="nav-right">
+    <a href="loopholes.html" class="nav-pill hot">Loopholes &#8594;</a>
+    <span class="nav-stamp">Budget 2025 &middot; ITA 2025</span>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-kicker">India Income Tax</div>
+  <h1>What actually changed in<br/><strong>Budget 2025</strong> — and what it means</h1>
+  <p class="hero-lead">
+    The government made its biggest overhaul to the new tax regime since it was introduced. Here's everything you need to know, without the jargon.
+  </p>
+  <div class="hero-meta">
+    <span class="live-dot">Verified July 2025</span>
+    <span>Sources: pib.gov.in &amp; incometaxindia.gov.in</span>
+  </div>
+</div>
+
+<div class="page">
+
+  <div class="snapshot">
+    <div class="snap">
+      <div class="snap-val">&#8377;12L</div>
+      <div class="snap-label">Effective zero-tax limit — everyone</div>
+    </div>
+    <div class="snap">
+      <div class="snap-val">&#8377;12.75L</div>
+      <div class="snap-label">Zero-tax for salaried (+ &#8377;75K deduction)</div>
+    </div>
+    <div class="snap">
+      <div class="snap-val">7</div>
+      <div class="snap-label">Tax slabs under the new regime</div>
+    </div>
+  </div>
+
+  <div class="section-label">New Tax Regime — Revised Slabs</div>
+
+  <div class="slab-wrap">
+    <div class="slab-wrap-head">
+      <h2>Income Tax Slabs &mdash; New Regime (FY 2025-26 onwards)</h2>
+      <p>The new regime is the default. You have to actively opt out to use the old one.</p>
+    </div>
+    <div class="slab-note">
+      For most people earning under &#8377;12 lakh: the Section 87A rebate of &#8377;60,000 wipes out the entire computed tax. You owe nothing. Salaried taxpayers get an extra &#8377;75,000 standard deduction on top, so their effective zero-tax ceiling is &#8377;12.75 lakh.
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Income Range</th>
+          <th>Rate</th>
+          <th>vs. Before</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Up to &#8377;4,00,000</td><td class="t-nil">Nil</td><td class="t-muted">Was &#8377;3L</td></tr>
+        <tr><td>&#8377;4,00,001 – &#8377;8,00,000</td><td class="t-5">5%</td><td class="t-muted">New split slab</td></tr>
+        <tr><td>&#8377;8,00,001 – &#8377;12,00,000</td><td class="t-10">10%</td><td class="t-muted">Was 15%</td></tr>
+        <tr><td>&#8377;12,00,001 – &#8377;16,00,000</td><td class="t-15">15%</td><td class="t-muted">Was 20%</td></tr>
+        <tr><td>&#8377;16,00,001 – &#8377;20,00,000</td><td class="t-20">20%</td><td class="t-muted">Was 25%</td></tr>
+        <tr><td>&#8377;20,00,001 – &#8377;24,00,000</td><td class="t-25">25%</td><td class="t-muted">Was 30%</td></tr>
+        <tr><td>Above &#8377;24,00,000</td><td class="t-30">30%</td><td class="t-muted">Threshold up from &#8377;15L</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-label">Other Changes — Budget 2025</div>
+
+  <div style="background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:22px 24px;">
+    <div class="changes">
+      <div class="change-row">
+        <div class="change-num">01</div>
+        <div class="change-text">
+          <strong>Section 87A rebate nearly tripled.</strong>
+          From <span class="amount">&#8377;25,000</span> (for income up to &#8377;7L) to <span class="amount">&#8377;60,000</span> (for income up to &#8377;12L). This is what makes the &#8377;12L zero-tax limit actually work — without it, you'd still owe tax on the top slabs.
+        </div>
+      </div>
+      <div class="change-row">
+        <div class="change-num">02</div>
+        <div class="change-text">
+          <strong>Standard deduction for salaried taxpayers raised to &#8377;75,000.</strong> Up from &#8377;50,000. It's a flat deduction — no bills needed, no conditions. Every salaried person and pensioner gets it automatically under the new regime.
+        </div>
+      </div>
+      <div class="change-row">
+        <div class="change-num">03</div>
+        <div class="change-text">
+          <strong>Senior citizens: TDS limit on interest doubled</strong> from <span class="amount">&#8377;50,000</span> to <span class="amount">&#8377;1,00,000</span> per year. Banks will no longer deduct tax on FD interest unless it crosses &#8377;1L annually — direct relief for retirees living on deposit income.
+        </div>
+      </div>
+      <div class="change-row">
+        <div class="change-num">04</div>
+        <div class="change-text">
+          <strong>TDS on rent threshold raised to &#8377;50,000/month.</strong> Previously &#8377;50,000 per year triggered TDS. Now it's per month. Tenants paying rents below this no longer need to deduct TDS or file Form 26QC.
+        </div>
+      </div>
+      <div class="change-row">
+        <div class="change-num">05</div>
+        <div class="change-text">
+          <strong>LRS remittance TCS threshold raised to &#8377;10 lakh</strong> from &#8377;7 lakh. Sending money abroad for education or travel? TCS only kicks in on the amount above &#8377;10L now. The collected TCS is still refundable via ITR filing — but it was always a cash-flow annoyance.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-label">Capital Gains — Where Things Stand</div>
+
+  <p class="prose">No changes to capital gains rates in Budget 2025 — those were restructured in Finance Act 2024. Here's the current picture.</p>
+
+  <div class="cg-grid" style="margin-top:16px;">
+    <div class="cg-card">
+      <h3>Long-Term Gains (LTCG)</h3>
+      <div class="cg-rate orange">12.5%</div>
+      <div class="cg-detail">
+        Flat rate on listed equity, equity mutual funds, and most other assets held beyond the threshold period.
+        12 months for listed securities; 24 months for everything else.
+        First &#8377;1.25 lakh of equity LTCG per year is exempt.
+      </div>
+    </div>
+    <div class="cg-card">
+      <h3>Short-Term Gains (STCG)</h3>
+      <div class="cg-rate red">20%</div>
+      <div class="cg-detail">
+        On listed equity shares and equity mutual funds held under 12 months.
+        For all other assets (property, gold, debt), short-term gains are added to income and taxed at your slab rate.
+      </div>
+    </div>
+  </div>
+
+  <div class="box box-orange" style="margin-top:14px;">
+    <strong>Indexation situation:</strong> Indexation was abolished in 2024 for most assets. But there's a carve-out for land &amp; buildings bought before July 23, 2024 — you can still choose between 20% with indexation or 12.5% without. Run the numbers for each property you own; the answer differs depending on how long you've held it.
+  </div>
+
+  <div class="section-label">The Income Tax Act, 2025</div>
+
+  <p class="prose">India replaced its entire income tax statute on April 1, 2026. The old Act had been amended piecemeal since 1961 — 819 sections, hundreds of provisos, circular references that required a professional just to locate the right clause. The new Act trims this down to 536 sections and rewrites everything in plain language. It's not a tax change — it's a readability change.</p>
+
+  <div class="ita-list" style="margin-top:20px;">
+    <div class="ita-item">
+      <span class="ita-tag">Structure</span>
+      <p><strong>819 sections condensed to 536.</strong> Duplicate provisions removed. The layout follows a logical sequence rather than decades of patchwork amendments.</p>
+    </div>
+    <div class="ita-item">
+      <span class="ita-tag">Language</span>
+      <p><strong>"Tax Year" replaces Financial Year / Assessment Year.</strong> The old distinction caused genuine confusion — FY 2025-26 was AY 2026-27 for assessment purposes. Under the new Act, it's all just Tax Year 2026.</p>
+    </div>
+    <div class="ita-item">
+      <span class="ita-tag">Compliance</span>
+      <p><strong>ITR revision deadline extended to March 31.</strong> You previously had until December 31 to correct a filed return. Now you get until the end of the tax year — so for Tax Year 2026, that's March 31, 2027.</p>
+    </div>
+    <div class="ita-item">
+      <span class="ita-tag">TDS / TCS</span>
+      <p><strong>All withholding tax rules consolidated into one place.</strong> Previously scattered across dozens of sections, making it difficult for small businesses and HR teams to stay compliant.</p>
+    </div>
+  </div>
+
+  <div class="section-label">New vs Old Regime — The Honest Tradeoff</div>
+
+  <p class="prose">The new regime wins for most people now, especially after the slab revisions. The old regime only makes sense if your deductions are large enough to more than offset the rate difference. Here's what each gives you.</p>
+
+  <div class="compare" style="margin-top:16px;">
+    <div class="compare-col new">
+      <h3>&#10003; New Regime (Default)</h3>
+      <ul>
+        <li>Lower rates across 7 slabs</li>
+        <li>&#8377;75K standard deduction (salaried)</li>
+        <li>&#8377;60K rebate → zero tax ≤ &#8377;12L</li>
+        <li>NPS employer 14% deduction (80CCD(2))</li>
+        <li>Best if you don't have a home loan, large HRA, or heavy 80C investments</li>
+      </ul>
+    </div>
+    <div class="compare-col old">
+      <h3>&#9675; Old Regime (Optional)</h3>
+      <ul>
+        <li>Section 80C up to &#8377;1.5L (PPF, ELSS, LIC)</li>
+        <li>HRA exemption (can be large in metro cities)</li>
+        <li>Home loan interest &#8377;2L (Sec 24b)</li>
+        <li>80D health insurance deduction</li>
+        <li>Best if total deductions exceed ~&#8377;3–4L</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box box-blue" style="margin-top:14px;">
+    Use the <a href="https://www.incometax.gov.in/iec/foportal/" target="_blank" rel="noopener">official IT department calculator</a> to compare your specific numbers. The break-even point depends on your income level and which deductions you qualify for.
+  </div>
+
+</div>
+
+<footer>
+  <p>Data verified from <a href="https://pib.gov.in" target="_blank" rel="noopener">pib.gov.in</a>, <a href="https://incometaxindia.gov.in" target="_blank" rel="noopener">incometaxindia.gov.in</a>, ClearTax, and PwC India tax summaries.</p>
+  <p style="margin-top:4px;">For information only. Not legal or financial advice. Consult a CA for your specific situation.</p>
+  <p style="margin-top:4px; color: var(--faint);">Last updated July 2025 &middot; Covers Budget 2025 (FY 2025-26) and Income Tax Act 2025 (effective April 1, 2026)</p>
+</footer>
+
+</body>
+</html>
